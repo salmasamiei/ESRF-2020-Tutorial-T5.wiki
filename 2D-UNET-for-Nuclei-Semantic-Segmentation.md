@@ -26,4 +26,7 @@ The skip connection from the downsampling path are concatenated with feature map
 At the final layer a 1x1 convolution is used to map each feature vector to the desired number of classes.
 ![DATASET](https://forums.fast.ai/uploads/default/original/2X/3/3563b067ce45471369f6d765d7186c1c95913eca.jpg)
 ## Dataset:
-Link:[Data Science Bowl 2018 Find the nuclei in divergent images to advance medical discovery](https://www.kaggle.com/c/data-science-bowl-2018#description)
+Link:[Data Science Bowl 2018 Find the nuclei in divergent images to advance medical discovery]
+
+//
+(https://www.kaggle.com/c/data-science-bowl-2018#description)
