@@ -16,16 +16,16 @@ UNet Architecture has 3 parts:
 * Bottleneck.
 
 ### Downsampling Path:
-It consists of ### two 3x3 convolutions (unpadded convolutions), each ### followed by a rectified linear unit (ReLU) and a ### 2x2 max pooling operation with stride 2 for downsampling. At each downsampling step, we double the number of feature channels.
+It consists of **two 3x3 convolutions** (unpadded convolutions), each **followed by a ReLU** (rectified linear unit) and a  **2x2 max pooling operation with stride 2** for downsampling. At each downsampling step, we double the number of feature channels.
 
 ### Upsampling Path:
-Every step in the expansive path consists of an ### upsampling of the feature map ### followed by a 2x2 convolution (“up-convolution” or "Transpose convolution"), a ### concatenation with the correspondingly feature map from the downsampling path, and ### two 3x3 convolutions, each ### followed by a ReLU.
+Every step in the expansive path consists of an **upsampling** of the feature map followed by a **2x2 convolution** (“up-convolution” or "Transpose convolution"), a  **concatenation** with the correspondingly feature map from the downsampling path, and **two 3x3 convolutions**, each **followed by a ReLU**.
 
 ### Skip Connection:
-The skip connection from the downsampling path is concatenated with a feature map during the upsampling path. These skip connections ### provide local information to global information while upsampling.
+The skip connection from the downsampling path is concatenated with a feature map during the upsampling path. These skip connections _provide local information to global information while upsampling_.
 
 ### Final Layer:
-At the final layer, a ### 1x1 convolution is used to map each feature vector to the desired number of classes, followed by a ### sigmoid function.
+At the final layer, a  **1x1 convolution** is used to map each feature vector to the desired number of classes, followed by a **sigmoid **function.
 
 ## Dataset:
 Link:[Data Science Bowl 2018 Find the nuclei in divergent images to advance medical discovery]
