@@ -1,8 +1,10 @@
+
+***
 # ESRF-2020 (Hands-on session)
 ## UNET Semantic Segmentation
 Arxiv Link: [U-Net: Convolutional Networks for Biomedical Image Segmentation](https://arxiv.org/abs/1505.04597)
 UNet is a fully convolutional network(FCN) that does image segmentation. Its goal is to predict each pixel's class. UNet is built upon the FCN and modified in a way that it yields better segmentation in medical imaging.
-![UNET](![unet](https://miro.medium.com/max/1804/1*O2NbipwBOdTMtj7ThBNTPQ.png))
+(![unet](https://miro.medium.com/max/1804/1*O2NbipwBOdTMtj7ThBNTPQ.png))
 
 ## Architecture
 UNet Architecture has 3 parts:
@@ -22,6 +24,6 @@ The skip connection from the downsampling path are concatenated with feature map
 
 ### Final Layer:
 At the final layer a 1x1 convolution is used to map each feature vector to the desired number of classes.
-
+![DATASET](https://forums.fast.ai/uploads/default/original/2X/3/3563b067ce45471369f6d765d7186c1c95913eca.jpg)
 ## Dataset:
 Link:[Data Science Bowl 2018 Find the nuclei in divergent images to advance medical discovery](https://www.kaggle.com/c/data-science-bowl-2018#description)
