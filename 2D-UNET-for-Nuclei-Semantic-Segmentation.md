@@ -25,9 +25,9 @@ Every step in the expansive path consists of an **upsampling** of the feature ma
 The skip connection from the downsampling path is concatenated with a feature map during the upsampling path. These skip connections _provide local information to global information while upsampling_.
 
 ### Final Layer:
-At the final layer, a  **1x1 convolution** is used to map each feature vector to the desired number of classes, followed by a **sigmoid **function.
+At the final layer, a  **1x1 convolution** is used to map each feature vector to the desired number of classes, followed by a **sigmoid ** function.
 
 ## Dataset:
-Link:[Data Science Bowl 2018 Find the nuclei in divergent images to advance medical discovery]
+ Data Science Bowl 2018 Find the nuclei in divergent images to advance medical discovery]
 (https://www.kaggle.com/c/data-science-bowl-2018#description)
 ![DATASET](https://forums.fast.ai/uploads/default/original/2X/3/3563b067ce45471369f6d765d7186c1c95913eca.jpg)
